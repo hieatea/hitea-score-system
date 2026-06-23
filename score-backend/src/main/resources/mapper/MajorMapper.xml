@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.score.scorebackend.mapper.MajorMapper">
+    <select id="selectAll" resultType="Major">
+        SELECT id, major_name AS majorName FROM major
+    </select>
+    <select id="selectById" resultType="Major">
+        select * from major where id=#{id}
+    </select>
+    <insert id="insert">
+        insert into major(major_name) values(#{majorName})
+    </insert>
+    <update id="update">
+        update major set major_name=#{majorName} where id=#{id}
+    </update>
+    <delete id="deleteById">
+        delete from major where id=#{id}
+    </delete>
+</mapper>

@@ -1,0 +1,24 @@
+# Java后端
+score-backend/target/
+score-backend/.idea/
+score-backend/*.iml
+score-backend/*.log
+score-backend/.mvn
+score-backend/mvnw
+score-backend/mvnw.cmd
+
+# Vue前端
+score-frontend/node_modules/
+score-frontend/dist/
+score-frontend/.vscode/
+score-frontend/.idea/
+score-frontend/npm-debug.log*
+score-frontend/pnpm-debug.log*
+
+# 通用
+.idea/
+.vscode/
+*.class
+*.swp
+*.swo
+.DS_Store
